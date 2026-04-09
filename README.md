@@ -1,8 +1,7 @@
-# Hi, I'm Srinivas 👋
+# Srinivas K 🚀
+Backend Engineer | DevOps | Azure | CI/CD
 
-🚀 Backend Engineer | DevOps | Cloud (Azure)
-
-I build scalable backend systems, multi-tenant architectures, and cloud-integrated applications.
+I build scalable backend systems, multi-tenant platforms, and cloud-based applications with a focus on performance and reliability.
 
 ## 🔧 Tech Stack
 - Backend: Node.js, .NET Core, Java
