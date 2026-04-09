@@ -29,4 +29,4 @@ I build scalable backend systems, multi-tenant architectures, and cloud-integrat
 - 1 year experience in Backend + DevOps
 
 ## 📫 Connect with me
-- LinkedIn: https://linkedin.com/in/yourlink
+- LinkedIn: https://www.linkedin.com/in/srinivas-k-218799267/
